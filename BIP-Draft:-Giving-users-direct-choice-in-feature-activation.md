@@ -1,10 +1,15 @@
 Note: This is an early draft. As specified by BIP1, I’m looking for input on the below, before submitting it as real draft/final. Kindly provide me with your comments, grammar corrections (I’m not a native English speaker), removal of unnecessary bias, etc. Thanks :)
 
 BIP: bip-olivierjanssens-userchoice
+
 Title: Giving users direct choice in feature activation
+
 Author: Olivier Janssens <oj@protonmail.ch>
+
 Status: (Early) Draft
+
 Type: Process
+
 Created: 2015-12-28
 
 **Definitions:**
